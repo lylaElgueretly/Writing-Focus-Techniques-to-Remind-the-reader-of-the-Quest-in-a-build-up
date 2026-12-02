@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloddon's Adventure — Build-up Workshop</title>
+<style>
+:root{--ink:#34434a;--muted:#69777b;--paper:#fbfaf6;--panel:#fffefa;--line:#d9dfd9;--sage:#dfe9df;--sage-dark:#587263;--blue:#e4edf0;--blue-dark:#55727c;--lilac:#eee8f1;--lilac-dark:#76617e;--sand:#f2eadb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 Georgia,serif}
+header{padding:30px 22px 24px;background:linear-gradient(135deg,#edf1e9,#f4eee6);border-bottom:1px solid var(--line)}
+.wrap{max-width:1050px;margin:auto}.kicker{font:700 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-dark)}
+h1{font-size:clamp(28px,4vw,40px);font-weight:500;margin:8px 0 5px}header p{margin:0;color:var(--muted);max-width:820px}
+main{max-width:1050px;margin:24px auto 60px;padding:0 18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 3px 14px #384a4010}
+h2{font-size:23px;font-weight:500;margin:0 0 6px}h3{font-size:17px;margin:17px 0 6px}
+.small{font:13px/1.55 Arial,sans-serif;color:var(--muted)}.tag{display:inline-block;font:700 11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:var(--sage);color:var(--sage-dark);margin-bottom:9px}
+.extract{font-size:17px;line-height:1.8;background:#f8f7f1;border-left:3px solid #b9c9bb;padding:16px 19px;border-radius:5px}.extract p{margin:0 0 12px}.extract p:last-child{margin:0}
+.taskhead{display:flex;gap:12px;align-items:flex-start}.num{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sage);color:var(--sage-dark);font:700 16px Arial}.taskhead p{margin:3px 0 0;color:var(--muted)}
+label{display:block;font:700 13px Arial,sans-serif;color:#536268;margin:13px 0 6px}
+textarea,select,input{width:100%;border:1px solid #cbd4d0;border-radius:8px;background:white;padding:11px 12px;color:var(--ink);font:16px/1.5 Georgia,serif}textarea{min-height:88px;resize:vertical}
+textarea:focus,select:focus,input:focus{outline:2px solid #b8cfc3;outline-offset:1px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.idea-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.idea{border:1px solid var(--line);border-radius:9px;padding:12px;background:#fff}.idea b{display:block;font:700 12px Arial,sans-serif;color:var(--sage-dark);margin-bottom:4px}.idea p{font-size:14px;color:var(--muted);margin:0}
+button{border:0;border-radius:8px;padding:10px 15px;font:700 13px Arial,sans-serif;cursor:pointer}.primary{background:#637f70;color:white}.secondary{background:var(--blue);color:var(--blue-dark)}button:hover{filter:brightness(.97)}
+.hint{background:#f2f5f0;border:1px solid #dce5dc;padding:12px 14px;border-radius:8px;margin-top:10px;font-size:14px;display:none}.hint.show{display:block}
+.feedback{font:13px Arial,sans-serif;color:var(--sage-dark);margin:8px 0 0;min-height:18px}
+.wordbank{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}.word{border:1px solid #d7dfda;border-radius:20px;padding:6px 10px;background:#f8faf7;font:13px Arial,sans-serif;cursor:pointer}.word:hover{background:var(--sage)}
+.quote{background:#f5f0f6;border-left:3px solid #b9a7c1;padding:13px 15px;border-radius:5px;margin:12px 0}.quote em{color:#66536f}
+.output{white-space:pre-wrap;background:#f8f7f1;border:1px dashed #cbd4ce;border-radius:8px;padding:15px;min-height:80px}
+ol.guide{padding-left:22px}ol.guide li{padding:4px 0}
+.seven{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.layer{background:#f7f5ef;border:1px solid #e6e0d4;border-radius:8px;padding:10px 12px;font-size:14px}.layer strong{color:#806b4d}
+.model{background:#f8f7f1;padding:17px 19px;border-radius:8px;border:1px solid var(--line);font-size:16px;line-height:1.8}.model p{margin:0 0 12px}.model p:last-child{margin:0}
+.footer{font:12px Arial,sans-serif;color:var(--muted);text-align:center;margin-top:26px}
+@media(max-width:680px){.grid,.idea-grid,.seven{grid-template-columns:1fr}.panel{padding:17px}.extract,.model{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Year 7 · narrative writing</div>
+<h1>Bloddon’s Adventure</h1>
+<p><strong>Two purposeful additions to a build-up:</strong> remind the reader of the quest without retelling the exposition; then plant a sensory clue and use dialogue and action to make the reader anticipate the climax.</p>
+</div></header>
+<main>
+<section class="panel">
+<span class="tag">Read and notice</span>
+<h2>The original build-up extract</h2>
+<div class="extract">
+<p>That had been yesterday. Now, sweating under the heat of a punishing sun, his feet already sore and his shoulders aching from his rucksack, Bloddon began to regret his desire to be a hero.</p>
+<p>“At least you came with me,” he said to his pet poggle, Dif, loping happily at his side. “We can find the herb together.”</p>
+<p>They plodded on all that day and the next, climbing mountains, crossing valleys and passing through small hamlets where dwarfs swarmed out to greet them – news of their quest having travelled ahead.</p>
+<p>Gifts of food and wine were pressed into Bloddon’s hands and that second night, he and his faithful friend slept contentedly under a starry sky.</p>
+</div>
+<h3>What might a reader who missed the exposition not know?</h3>
+<p>The extract mentions a quest and a herb, but does not explain why the herb matters. It also says Bloddon wants to be a hero, but does not remind us why he is so determined. We can supply these missing details briefly through his thoughts — not by starting the story again.</p>
+</section>
+
+<section class="panel">
+<div class="taskhead"><div class="num">1</div><div><h2>Remind the reader of the quest</h2><p>Add a short thought immediately after the first paragraph.</p></div></div>
+<div class="quote"><strong>The reader only needs these essential links:</strong><br>magical herb → potion → help the dwarfs defeat the orcs → peace.<br>Also remind us that Bloddon was mocked and wants to prove himself.</div>
+<ol class="guide">
+<li>What is Bloddon trying to find?</li>
+<li>Why is it important to the dwarfs?</li>
+<li>What will happen if he fails?</li>
+<li>What does he want to prove to the people who mocked him?</li>
+<li>Put these ideas into <strong>two or three sentences of thought</strong>. Do not explain the whole history of the dwarfs, the orcs or the quest.</li>
+</ol>
+<label for="thought">Write Bloddon’s thought</label>
+<textarea id="thought" placeholder="What if he returned without the herb? ..."></textarea>
+<p class="feedback" id="thoughtCount"></p>
+</section>
+
+<section class="panel">
+<div class="taskhead"><div class="num">2</div><div><h2>Generate a clue that hints at the climax</h2><p>Before writing, decide what the reader might notice on the journey that suggests the orcs — or another hostile presence — may be near.</p></div></div>
+<p class="small">Do not reveal the villain, show the attack or explain what will happen. Plant a clue that makes the reader wonder.</p>
+<div class="idea-grid">
+<div class="idea"><b>1 · Think about the villain</b><p>What might the orcs leave behind or bring with them? Think of their presence, habits, movement, smell, sounds or the damage they cause.</p></div>
+<div class="idea"><b>2 · Choose a trace</b><p>Could Bloddon notice a smell, a sound, a sight or an unpleasant touch? Choose one detail that could belong to a hostile creature.</p></div>
+<div class="idea"><b>3 · Decide where it appears</b><p>Is it on the path, near the trees, beyond the rocks or somewhere the travellers have just passed?</p></div>
+<div class="idea"><b>4 · Keep the clue incomplete</b><p>Give the reader evidence, not an explanation. Do not name the orcs or show exactly what they are doing.</p></div>
+<div class="idea"><b>5 · Make the character react</b><p>What does Bloddon or Dif do when they notice it? A pause, a glance, a sniff or a sudden stillness can raise tension.</p></div>
+<div class="idea"><b>6 · Create a question</b><p>What do you want the reader to wonder? Who is nearby? How close are they? Have they been noticed?</p></div>
+</div>
+<label for="clue">My possible clue (one sentence or phrase)</label>
+<textarea id="clue" placeholder="A trail of huge, muddy footprints disappeared beneath the trees..."></textarea>
+<label for="readerQuestion">What question will this make the reader ask?</label>
+<input id="readerQuestion" placeholder="Who — or what — has been here?">
+</section>
+
+<section class="panel">
+<div class="taskhead"><div class="num">3</div><div><h2>Expand one sensory detail using our seven layers</h2><p>Start with one complete sensory word or phrase. Then build seven vivid layers around that same detail, as in the Odile example.</p></div></div>
+<p class="small">Choose ONE sense: sight, sound, smell or negative touch. The seven layers are not seven different techniques or seven separate senses. They are seven increasingly vivid descriptions/comparisons of the same sensory detail — like Odile’s seven unpleasant layers of scent.</p>
+<label for="sense">Choose your sense</label>
+<select id="sense" onchange="updateWords()">
+<option value="sight">Sight — something unsettling seen</option>
+<option value="sound">Sound — something unsettling heard</option>
+<option value="smell">Smell — an unpleasant smell</option>
+<option value="touch">Touch — an unpleasant physical sensation</option>
+</select>
+<label>Choose a starting point, or write your own</label><div class="wordbank" id="wordbank"></div>
+<label for="seed">My one complete sensory word or phrase</label>
+<input id="seed" placeholder="e.g. a rancid smell">
+<h3>Build the seven layers</h3>
+<p class="small">Keep every layer connected to the same sensory detail. Make the descriptions vivid and increasingly unpleasant or disturbing. You are building a chain of images, not adding unrelated details.</p>
+<div class="seven">
+<div class="layer"><strong>Layer 1</strong><textarea id="l1" placeholder="A first vivid comparison..."></textarea></div>
+<div class="layer"><strong>Layer 2</strong><textarea id="l2" placeholder="Another comparison..."></textarea></div>
+<div class="layer"><strong>Layer 3</strong><textarea id="l3" placeholder="Make the image more unpleasant..."></textarea></div>
+<div class="layer"><strong>Layer 4</strong><textarea id="l4" placeholder="Continue the chain..."></textarea></div>
+<div class="layer"><strong>Layer 5</strong><textarea id="l5" placeholder="Choose another vivid image..."></textarea></div>
+<div class="layer"><strong>Layer 6</strong><textarea id="l6" placeholder="Increase the impact..."></textarea></div>
+<div class="layer"><strong>Layer 7</strong><textarea id="l7" placeholder="Finish with your strongest image..."></textarea></div>
+</div>
+<div class="quote"><strong>Odile reminder:</strong> the seven layers of scent were all different comparisons for one smell — from the smell between toes and week-old fish to a sailor’s earwax. Each image gave the reader another reason to recoil. Use that same chain-of-seven approach with your chosen sensory detail.</div>
+<label for="sensoryParagraph">Join the seven layers into a flowing sentence or short passage</label>
+<textarea id="sensoryParagraph" style="min-height:125px" placeholder="The smell was ..."></textarea>
+</section>
+
+<section class="panel">
+<div class="taskhead"><div class="num">4</div><div><h2>Add a quote and an action</h2><p>Let the dialogue respond to the clue. Then make something happen — but stop before the climax.</p></div></div>
+<div class="quote"><em>“Do you smell that, Dif?” Bloddon whispered. “It cannot be far away.”</em><br><span class="small">This hints that Bloddon recognises a threatening presence. It does not reveal who is there or what they will do.</span></div>
+<ol class="guide">
+<li>Who speaks — Bloddon, a companion, or someone they meet?</li>
+<li>What can they say that suggests they recognise the clue or fear what it might mean?</li>
+<li>What small action follows the quote? Does Dif stop, does a branch snap, does Bloddon turn, or does something vanish from sight?</li>
+<li>Leave the danger unresolved. The reader should want to know what happens next.</li>
+</ol>
+<label for="quoteLine">Write your line of dialogue</label><textarea id="quoteLine" placeholder="“...,” Bloddon whispered."></textarea>
+<label for="actionLine">Write the action that follows</label><textarea id="actionLine" placeholder="Dif's ears flattened. A shape moved behind the rocks..."></textarea>
+</section>
+
+<section class="panel">
+<span class="tag">Model answer</span>
+<h2>How the additions can fit into the original extract</h2>
+<p class="small">Notice the thought is brief. The sensory detail is one chain of seven comparisons. The dialogue and action hint at danger but do not reveal the climax.</p>
+<div class="model">
+<p>That had been yesterday. Now, sweating under the heat of a punishing sun, his feet already sore and his shoulders aching from his rucksack, Bloddon began to regret his desire to be a hero.</p>
+<p><strong><em>What if he failed?</em></strong> The magical herb was the only thing that could help them make a potion powerful enough to drive the orcs away and give the dwarfs a chance to live in peace. He could still hear the dwarfs laughing when he had promised to find it. He would not return empty-handed. He would prove them wrong.</p>
+<p>“At least you came with me,” he said to his pet poggle, Dif, loping happily at his side. “We can find the herb together.”</p>
+<p>They plodded on all that day and the next, climbing mountains, crossing valleys and passing through small hamlets where dwarfs swarmed out to greet them – news of their quest having travelled ahead.</p>
+<p>Beyond the last hamlet, a foul smell drifted across the path. It was like wet animal hides left rotting in a cave, like meat forgotten beneath the summer sun, like a butcher’s bin crawling with flies, like sour milk spilled over old leather, like a dead fish trapped in a muddy pond, like burnt hair mixed with damp ashes, like the breath of something that had fed on decay. Bloddon wrinkled his nose. Dif stopped trotting and sniffed the air, his ears suddenly alert.</p>
+<p>“That smell,” Bloddon whispered. “I was hoping we were still a long way from them.”</p>
+<p>A low rustle came from the rocks ahead. Dif pressed close to Bloddon’s leg. Bloddon tightened his grip on the strap of his rucksack and stared into the dark gap between the stones.</p>
+<p>Gifts of food and wine were pressed into Bloddon’s hands and that second night, he and his faithful friend slept contentedly under a starry sky.</p>
+</div>
+<p class="small"><strong>Teacher note:</strong> The seven smell comparisons are a model of the Odile-style chain. The line “a long way from them” hints at the orcs without naming them. The rustle and the characters’ reaction move the scene towards danger; the encounter itself is saved for the climax.</p>
+</section>
+
+<section class="panel">
+<span class="tag">Your writing</span><h2>Put your additions together</h2>
+<p class="small">Refresh the combined writing as you work, then copy it into your document.</p>
+<div class="output" id="finalOutput">Your writing will appear here.</div>
+<button class="primary" onclick="assemble()">Refresh my combined writing</button>
+<button class="secondary" onclick="copyWork()">Copy my writing</button>
+<p class="feedback" id="copyStatus"></p>
+</section>
+
+<section class="panel">
+<h2>Final check</h2>
+<p><label><input type="checkbox" style="width:auto;margin-right:8px"> My thought reminds the reader why the herb matters and why Bloddon is determined — without retelling the exposition.</label></p>
+<p><label><input type="checkbox" style="width:auto;margin-right:8px"> I generated a clue that could suggest the orcs or another hostile presence.</label></p>
+<p><label><input type="checkbox" style="width:auto;margin-right:8px"> I expanded ONE sensory detail through seven vivid comparisons, following the Odile method.</label></p>
+<p><label><input type="checkbox" style="width:auto;margin-right:8px"> My quote hints at the danger, and an action moves the story forward.</label></p>
+<p><label><input type="checkbox" style="width:auto;margin-right:8px"> I have not revealed the climax.</label></p>
+</section>
+<div class="footer">Bloddon’s Adventure · Build-up writing workshop</div>
+</main>
+<script>
+const banks={
+ sight:["a crooked shadow","a trail of enormous footprints","a dark shape on the ridge","a torn strip of coarse hide","a strange glint between the rocks"],
+ sound:["a low, guttural growl","a dragging scrape","a heavy thud beyond the trees","a harsh metallic clank","a branch snapping nearby"],
+ smell:["a foul, rancid smell","the stink of rotting meat","a rank animal odour","a smoky, greasy stench","the smell of damp, decaying hides"],
+ touch:["a sudden icy chill","a clammy smear","a rough, sharp scrape","a prickling sensation","a sticky patch on his hand"]
+};
+function updateWords(){const s=document.getElementById('sense').value;document.getElementById('wordbank').innerHTML=banks[s].map(w=>`<button class="word" type="button" onclick="chooseWord('${w.replace(/'/g,"\\'")}')">${w}</button>`).join('')}
+function chooseWord(w){document.getElementById('seed').value=w;document.getElementById('seed').focus()}
+function assemble(){const get=id=>document.getElementById(id).value.trim();const p=[];if(get('thought'))p.push('THOUGHT\n'+get('thought'));if(get('sensoryParagraph'))p.push('SENSORY CLUE\n'+get('sensoryParagraph'));if(get('quoteLine'))p.push('DIALOGUE\n'+get('quoteLine'));if(get('actionLine'))p.push('ACTION\n'+get('actionLine'));document.getElementById('finalOutput').textContent=p.length?p.join('\n\n'):'Add your writing above first.'}
+function copyWork(){assemble();const t=document.getElementById('finalOutput').textContent;if(navigator.clipboard&&t!=='Add your writing above first.'){navigator.clipboard.writeText(t).then(()=>document.getElementById('copyStatus').textContent='Copied.').catch(()=>document.getElementById('copyStatus').textContent='Select the combined writing and copy it.')}else document.getElementById('copyStatus').textContent='Select the combined writing and copy it.'}
+function countWords(id){const v=document.getElementById(id).value.trim();return v?v.split(/\s+/).length:0}
+document.getElementById('thought').addEventListener('input',()=>document.getElementById('thoughtCount').textContent=countWords('thought')+' words · Keep it to 2–3 purposeful sentences.')
+updateWords();
+</script>
+</body></html>
